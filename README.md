@@ -68,6 +68,9 @@ The Power BI dashboard contains **6 business-focused pages**:
 
 ---
 
+## Presentaion Recording :
+https://drive.google.com/file/d/1EjEvzHW4mxXkLwl7vPtvsPrOysAxGPRu/view?usp=drive_link
+
 ## 🔑 Key Insights
 
 ### 💰 Financial Performance
